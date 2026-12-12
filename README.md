@@ -1,16 +1,17 @@
-# React + Vite
+**Najciekawsze ptaki świata (subiektywnie)**
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Kilka słów o projekcie:**
+Projekt przedstawia subiektywny wybór najciekawszych ptaków świata. Każdy z nich został krótko opisany w formie artykułu oraz zbioru ciekawostek. Przy każdym gatunku został uwzględniony odnośnik do odpowiedniego artykułu na Wikipedii.
 
-Currently, two official plugins are available:
+**Funkcjonalności w JS:**
+**Galeria zdjęć**– możliwość przeglądania zdjęć w obrębie każdego artykułu.
+**Quiz**– interaktywny quiz sprawdzający wiedzę o ptakach.
+**Przycisk powrotu na górę strony** – ułatwienie powrotu do panelu nawigacji dla mniejszych urządzeń.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Wykorzystane technologie:**
+HTML – struktura i zawartość strony.
+CSS – wygląd strony i responsywność zależna od wielkości ekranu.
+JavaScript – obsługa interaktywnych elementów oraz quizu.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+**link do storny:**
+**https://rac00se.github.io/Subiektywnie-Najciekawsze-Ptaki/**

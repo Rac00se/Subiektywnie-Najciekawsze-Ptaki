@@ -55,7 +55,7 @@ export const quizQuestions = [
     explanation: "Skrzydła pingwinów są przystosowane do pływania."
   },
   {
-    question: "6. Który ptak odbywa wyjątkowo długie wędrówki między Arktyką a Antarktyką?",
+    question: "6. Który ptak odbywa wyjątkowo długie wędrówki między Arktyką a Antarktydą?",
     answers: [
       "Wróbel zwyczajny",
       "Sikora bogatka",

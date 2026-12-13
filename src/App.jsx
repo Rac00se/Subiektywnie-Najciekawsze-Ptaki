@@ -1,18 +1,33 @@
+import { useState, useEffect } from "react";
 import Header from "./components/Header";
 import BirdArticle from "./components/BirdArticle";
-import Footer from "./components/Footer";
-import { birdsData } from "./data/birdsData";
-import BackToTop from "./components/BackToTop";
 import Quiz from "./components/Quiz";
+import Footer from "./components/Footer";
+import BackToTop from "./components/BackToTop";
+import { birdsData } from "./data/birdsData";
 import { quizQuestions } from "./data/quizData";
 
 export default function App() {
+  const [darkMode, setDarkMode] = useState(false);
+
+  useEffect(() => {
+    if (darkMode) {
+      document.body.classList.add("dark-theme");
+    } else {
+      document.body.classList.remove("dark-theme");
+    }
+  }, [darkMode]);
+
+  const toggleTheme = () => {
+    setDarkMode((prev) => !prev);
+  };
+
   return (
     <>
       <Header
         birds={birdsData}
-        darkMode={false}
-        onToggleTheme={() => alert("Przełączanie motywu w innym commit")}
+        darkMode={darkMode}
+        onToggleTheme={toggleTheme}
       />
 
       <main>
@@ -24,11 +39,9 @@ export default function App() {
 
         <Quiz questions={quizQuestions} />
       </main>
-       <BackToTop />
-
 
       <Footer />
-     
+      <BackToTop />
     </>
   );
 }

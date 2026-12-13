@@ -3,6 +3,8 @@ import BirdArticle from "./components/BirdArticle";
 import Footer from "./components/Footer";
 import { birdsData } from "./data/birdsData";
 import BackToTop from "./components/BackToTop";
+import Quiz from "./components/Quiz";
+import { quizQuestions } from "./data/quizData";
 
 export default function App() {
   return (
@@ -19,6 +21,8 @@ export default function App() {
         {birdsData.map((bird) => (
           <BirdArticle key={bird.id} bird={bird} />
         ))}
+
+        <Quiz questions={quizQuestions} />
       </main>
        <BackToTop />
 

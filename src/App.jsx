@@ -2,6 +2,7 @@ import Header from "./components/Header";
 import BirdArticle from "./components/BirdArticle";
 import Footer from "./components/Footer";
 import { birdsData } from "./data/birdsData";
+import BackToTop from "./components/BackToTop";
 
 export default function App() {
   return (
@@ -19,8 +20,11 @@ export default function App() {
           <BirdArticle key={bird.id} bird={bird} />
         ))}
       </main>
+       <BackToTop />
+
 
       <Footer />
+     
     </>
   );
 }

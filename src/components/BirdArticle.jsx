@@ -1,12 +1,11 @@
-//import Gallery from "./Gallery";
-//komentarz wyrzej bo trzeba uzupelnic galerie bo krzyczy
+import Gallery from "./Gallery";
+
 export default function BirdArticle({ bird }) {
   return (
     <article id={bird.id}>
       <h2>{bird.title}</h2>
 
-      {/* <Gallery images={bird.images} /> */}
-      <p>[Tu w następnym commit pojawi się galeria zdjęć]</p>
+      <Gallery images={bird.images} />
 
       <section className="description">
         <h3>Opis</h3>
